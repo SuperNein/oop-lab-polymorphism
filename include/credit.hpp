@@ -10,6 +10,8 @@ public:
     double metric() const override;
     bool isAnnuity() const noexcept;
 
+    BankProduct* clone() const override;
+
 protected:
     std::ostream& print(std::ostream& os) const override;
     std::istream& read(std::istream& is) override;

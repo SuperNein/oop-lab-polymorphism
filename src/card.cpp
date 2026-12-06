@@ -22,6 +22,10 @@ bool Card::hasCashback() const noexcept {
     return rate_ > 0.0;
 }
 
+BankProduct* Card::clone() const {
+    return new Card(*this);
+}
+
 std::ostream& Card::print(std::ostream& os) const {
     os << "Card:"
        << " spending=" << spending_

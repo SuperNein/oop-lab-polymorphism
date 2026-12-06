@@ -27,6 +27,10 @@ bool Deposit::isCumulative() const noexcept {
     return cumulative_;
 }
 
+BankProduct* Deposit::clone() const {
+    return new Deposit(*this);
+}
+
 std::ostream& Deposit::print(std::ostream& os) const {
     os << "Deposit:"
        << " sum=" << sum_

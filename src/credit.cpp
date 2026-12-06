@@ -36,6 +36,10 @@ bool Credit::isAnnuity() const noexcept {
     return annuity_;
 }
 
+BankProduct* Credit::clone() const {
+    return new Credit(*this);
+}
+
 std::ostream& Credit::print(std::ostream& os) const {
     os << "Credit:"
        << " sum=" << sum_

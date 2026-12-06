@@ -11,6 +11,8 @@ public:
 
     bool operator==(const BankProduct&) const;
 
+    virtual BankProduct* clone() const = 0;
+
     friend std::ostream& operator<<(std::ostream& os, const BankProduct& obj);
     friend std::istream& operator>>(std::istream& is, BankProduct& obj);
 

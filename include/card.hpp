@@ -11,6 +11,8 @@ public:
     double metric() const override;
     bool hasCashback() const noexcept;
 
+    BankProduct* clone() const override;
+
 protected:
     std::ostream& print(std::ostream& os) const override;
     std::istream& read(std::istream& is) override;
