@@ -2,6 +2,8 @@
 
 #include "bank_product.hpp"
 
+#include <cstddef>
+
 class BankProductCollection {
 public:
     BankProductCollection() = default;
@@ -13,7 +15,8 @@ public:
     BankProductCollection& operator=(const BankProductCollection&);
     BankProductCollection& operator=(BankProductCollection&&) noexcept;
 
-    friend void swap(BankProductCollection& s1, BankProductCollection& s2) noexcept;
+    void clear() noexcept;
+    friend void swap(BankProductCollection& obj1, BankProductCollection& obj2) noexcept;
 
     void add(const BankProduct& item);
     void remove(std::size_t index);
@@ -22,8 +25,6 @@ public:
     bool empty() const noexcept;
 
     double sum() const;
-
-    void clear() noexcept;
 
     BankProduct& operator[](std::size_t index);
     const BankProduct& operator[](std::size_t index) const;
