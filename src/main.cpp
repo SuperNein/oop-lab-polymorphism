@@ -6,7 +6,6 @@
 
 #include <iostream>
 #include <iomanip>
-#include <sstream>
 
 int main() {
     std::cout << std::fixed
